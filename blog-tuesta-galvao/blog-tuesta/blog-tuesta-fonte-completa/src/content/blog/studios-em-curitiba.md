@@ -1,5 +1,5 @@
 ---
-title: "Studios em Curitiba: por que viraram tendência e onde vale a pena"
+title: "Studios em Curitiba: por que viraram tendência e onde vale a pena comprar ou alugar"
 description: "Studios dominam os lançamentos em Curitiba em 2026. Entenda por que, quanto rende de aluguel, em que bairros procurar e o que conferir antes de comprar."
 pilar: "morar-e-investir-em-curitiba"
 keyword: "studio em Curitiba"
