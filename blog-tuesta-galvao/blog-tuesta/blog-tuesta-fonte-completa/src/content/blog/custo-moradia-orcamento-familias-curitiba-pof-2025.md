@@ -1,5 +1,5 @@
 ---
-title: "Quanto a moradia pesa no orçamento: o que a nova POF do IBGE mostra sobre o Paraná e Curitiba"
+title: "Quanto a moradia pesa no orçamento: o que os dados do IBGE mostram sobre o Paraná e Curitiba em 2026"
 description: "A habitação caiu de 27,9% para 24,9% do orçamento das famílias. Mas o aluguel pago subiu — e em Curitiba subiu o dobro da inflação. O que isso muda para quem aluga e para quem tem imóvel."
 pilar: "morar-e-investir-em-curitiba"
 keyword: "custo de moradia em Curitiba"
