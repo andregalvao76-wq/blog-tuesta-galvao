@@ -1,5 +1,5 @@
 ---
-title: "Como saber se um imóvel alaga em Curitiba? Guia de checagem e seguro"
+title: "Como saber se um imóvel alaga em Curitiba? Guia de checagem e como contratar o seguro residencial"
 description: "Metade dos compradores do Sul já descartou um imóvel por risco climático. Como checar se o endereço alaga em Curitiba e o que o seguro cobre de verdade."
 pilar: "morar-e-investir-em-curitiba"
 keyword: "imóvel que alaga em Curitiba"
