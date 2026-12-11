@@ -1,8 +1,8 @@
 ---
-title: "Risco climático já faz 4 em cada 10 brasileiros descartarem um imóvel — e no Sul são 5"
-description: "Pesquisa mostra que 40% já desistiram de um imóvel por risco climático, e 51% no Sul. O que os dados dizem sobre Curitiba e como checar o risco de um endereço antes de comprar."
+title: "Como saber se um imóvel alaga em Curitiba? Guia de checagem e seguro"
+description: "Metade dos compradores do Sul já descartou um imóvel por risco climático. Como checar se o endereço alaga em Curitiba e o que o seguro cobre de verdade."
 pilar: "morar-e-investir-em-curitiba"
-keyword: "risco climático imóvel Curitiba"
+keyword: "imóvel que alaga em Curitiba"
 lp: "avalie"
 pubDate: 2026-12-11
 author: "Equipe Tuesta & Galvão"
